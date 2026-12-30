@@ -22,7 +22,6 @@
 ./formatmapdata.sh ../data/HeroJourney.txt ./herojourney.html &
 ./formatmapdata.sh ../data/Zones.txt ./zones.html &
 ./formatmapdata.sh ../data/Recipes.txt ./recipes.html &
-./formatmapdata.sh ../data/Achievements.txt ./achievements.html &
 ./formatmapdata.sh ../data/Equipment.txt ./equipment.html &
 ./formatmapdata.sh ../data/Attributes.txt ./attributes.html &
 ./formatmapdata.sh ../data/Skins.txt ./skins.html &
@@ -38,14 +37,14 @@ for f in ../data/Race-*
 do
     o=${f##*-}
     o=${o%.txt}
-    ./formatmapdata.sh "$f" "./$o.html" &
+    ./formatmapdata.sh "$f" "../$o.html" &
 done
 
 for f in ../data/ChangeLog-*
 do
     o=${f##*-}
     o=${o%.txt}
-    ././formatmapdatachangelog.sh "$f" "./ChangeLog$o.txt" &
+    ././formatmapdatachangelog.sh "$f" "../ChangeLog$o.txt" &
 done
 
 
