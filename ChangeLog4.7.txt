@@ -1,0 +1,236 @@
+- Reduce map dimensions and remove lots of terrain, creeps, bosses and NPCs.
+- Support Forsaken Kingdom.
+- Library ItemUtils supports extended inventories and equipment of Forsaken Kingdom.
+- Heroes and Equipment Bags start with a Backpack item now.
+- Add equipment items of Forsaken Kingdom to Armory and save codes.
+- Add hero Forsaken Paladin.
+- Add class Priest.
+- Revise class Paladin.
+- Add class VIP.
+- Remove custom logo.
+- Replace UnitIndex which is a dependency of UnitEventEx with Indexer from NewBonus system to prevent bugs.
+- Register missing Goblin research Berserk Tank.
+- Add missing hotkey for unit Nerubian Queen.
+- Fix maximum movement speed of Heavy Tank for race Goblin.
+- Alchemist Lab supports race Freelancer now.
+- Neutral Alchemist Lab supports converting units now.
+- Move ability Purchase Unit from Alchemist Lab to Auction House.
+- Function GetPlayerFromString returns null if given string is empty.
+- Make Archdruid a range hero.
+- Change hotkeys of several class abilities.
+- Refactor GUI triggers into vJass.
+- Move vJass code from GUI triggers into external files.
+- Change Tauren hero mount to Wyvern.
+- Change hero class of Blademaster heroes from Warrior to Rogue.
+- Change hero class of Lich King from Necromancer into Death Knight.
+- Fix several profession craft ability IDs.
+- Split crafted items of profession Thief into all profession ranks.
+- Fix icon of property Gnomeregan.
+- Add gates to water entries of start locations.
+- Replace Undead Shipyard at Sunwell Grove by High Elf Shipyard.
+- Move properties into shallow water to allow buying ships.
+- Scale down building Water Oil Platform.
+- Connect multiple areas with each other using shallow water and bridges to allow AI to move anywhere on the map.
+- Computer won't get any navy hero anymore.
+- Revise alliances chat commands.
+- Check for positive amounts in resources system chat commands.
+- Check if resource is transferable for resource system chat commands.
+- Add chat commands like "-gold", "-lumber", "-iron", "-favor" etc. into resources system.
+- Use system ItemCarrierGroups.
+- Make more strings translatable.
+- Improve English texts including hero tooltips.
+- Improve German translation.
+- Remove unused assets.
+- Remove achievements.
+- Remove custom attributes.
+- Remove German buff for Cover.
+- Remove unused Running Wild content.
+- Remove unused Evoker Dragon Form content.
+- Remove item Lumber carried by Pack Horse.
+- Remove hero ability tooltips from non-hero abilities.
+- Remove clans.
+- Remove prestored save codes.
+- Remove letter save codes and Mailbox from Theramore.
+- Remove player housings.
+- Remove chat command "-pingf".
+- Remove chat command "-bounty".
+- Remove chat command "-bounties".
+- Remove chat command "-passive".
+- Remove chat command "-maxbosslevels".
+- Remove Goblin Bank.
+- Reduce history size of Log to avoid exceeding JASS array limit.
+- Fix PagedButtonsUI init loop for players.
+- Fix integer literal in WoWReforgedComputer.
+- Second Equipment Bag replaces Divine Golems in hero journey.
+- Support save codes for all wall buildings.
+- Settings UI lists personal player settings now.
+- Revise info quests.
+- Reduce model scalings of neutral Dimensional Ships.
+- Blood Elf and High Elf arcane sanctums are faith mines now.
+- Add function AddCustomUnitTypeOnEnterOnly to library CustomUnitTypes.
+- Units for profession Farmer are registered as custom unit types now.
+- QueueUI uses functions from other libraries now.
+- Fix bugs in WoWReforgedBackpacks.
+- Fix bugs in PagedButtons.
+- Fix bugs in StringUtils.
+- Fix bugs in Log.
+- Fix bugs in PlayerColorUtils.
+- Fix bugs in DiplomacyUI.
+- GetNextUnitToSelect returns the actual next selected unit now and not the last one.
+- Save codes use the character ? as unknown character now.
+- Fix bugs in Tunnel.
+- Goblin Tunnels work as tunnels now.
+- Fix counting legendary items when completing Forsaken quest 4.
+- Fix bonus for Ancient Bow.
+- Fix disabling Hunting Bow for carrier when dropping it.
+- Fix disabling Dalaran Shield on building's death.
+- Fix disabling effect on dropping item Orb of Magic.
+- Fix Vrykul champion resurrection location.
+- Fix Tauren resurrection location.
+- Fix using dummy for Nerubian Web attacks.
+- Check if killing unit is null when updating boss kills.
+- Fix registering conversion event for Goblin quest 4.
+- Fix effects of Selfdestruct ability.
+- Fix sharing vision of treasures with all players in Kul Tiras quest 2.
+- Fix special effect for Lich King in Naga quest 4.
+- Fix completing quest item 1 of Demon quests 1 and 2.
+- Fix hiding leaderboard for Jaina quest 2.
+- Fix chat command "-centaursoff".
+- Fix detecting item type for profession selection from tavern.
+- Use GetHighestHeroLevel for race and profession selection instead of only GetHeroLevel1.
+- Fix hero level check for 45 instead of 50 for second profession.
+- Fix cleanup for cinematic Sea Battle.
+- Fix cleanup for cinematic Blood Elf Quest 4.
+- Fix actual player for game start in player selection.
+- Fix removing dummy for Orb of Web.
+- Fix endless recursion for item Demon Slayer and Orb of Light and Lordaeron Scarlet Crusade.
+- Fix item type boundaries for Unlimited Bag of Food.
+- Fix quest item drop location for Village quest 4.
+- Fix transformation effect of villagers for Village quest 4.
+- Fix duplicated Draenei check for Lich King quest 4.
+- Fix removing quest item for Goblin quest 4.
+- Fix random target location for Jaina quest 2 Infernals.
+- Fix periodic Tuskarr Fish Traps resource gain.
+- Fix Murloc Swarming effect.
+- Fix Revive Ghosts of the Sea check for valid targets.
+- Use localized error message for Revive Ghosts of the Sea.
+- Fix disabling Goblin Oil Platforms on death.
+- Localize error message for Sunwell Resurrection.
+- Fix changing ownership of targets for Sunwell Resurrection.
+- Simplify checks for periodic Dwarf Lumber Mill auto return.
+- Change alias for chat command "-order" from "-o" into "-or".
+- Add JASS function EnumDestructablesInCircle to library DestructableUtils.
+- Rename UnitGroupRespawnSystem into UnitGroupRespawn.
+- Rename SaveCodeSystem into SaveCodes.
+- Rename ItemUnstackSystem into ItemUnstack.
+- Rename CargoLocationSystem into CargoLocation.
+- Remove moving bosses Cenarius and Deathwing.
+- Add library OnUnitRemoval which replaces unsafe RemoveUnit hooks.
+- Prevent Dalaran Blink from teleporting into player selection.
+- Remove Dalaran building Magical Pen h09Y.
+- Add JASS function ForceRemoveForce to ForceUtils.
+- Fix resources gathering by Goblin Oil Platforms.
+- Add vote "-2vs2".
+- Remove messages when picking up and dropping legendary items.
+- Add ability Expand Inventory to command buttons.
+- Remove custom spell Mind Control.
+- Remove neutral building minimap icon for Fel Fountain.
+- Remove neutral building minimap icon for Well.
+- Scale down building Dragon Roost by Dragon Breeder.
+- Fix changing races for neutral Alchemist Labs.
+- Fix page names in Alchemist Labs.
+- Add ground texture to High Elf Farm.
+- Add ground texture to High Elf Housing.
+- Scale down neutral Dimensional Ships and remove shadows.
+- Remove tooltip frame from backpack UI.
+- Change cheat "-revive" into "-res".
+- Add JASS function DropAllItemsFromHeroAt.
+- Add JASS function GetMapNeutralZoneRect.
+- JASS functions to get neutral zone info do not require a player parameter anymore.
+- High Elf Sunwell Resurrection works for all non-structure and non-mechanical Undead units now.
+- Cheat "-evolution" lists Evolution level and works for every player now.
+- JASS function GetMapAllowConfigureAIPlayer returns only true now for the first 10 players.
+- PlayerColorUtils supports PLAYER_COLOR_BLACK.
+- Generate website data into sub folder "wowr-website" now.
+- Add and use JASS function GetRandomDropableItemTypeId to never generate items with ITEM_TYPE_CAMPAIGN or which are not sellable.
+- Fix icon position of equipment items in Armory.
+- Move neutral buildings on Theramore.
+- Add JASS function GetPlayerNameWithoutTagColoredSimple.
+- Add JASS function GetPlayerNameWithoutTagColored.
+- Use player names without tags now in most messages and UI elements.
+- Item Bow of Fire causes 10 damage and fix its tooltip.
+- Less feedback for visual chat commands and make strings translatable.
+- Fix death animation for Beehive for profession Farmer.
+- Replace creep Beehive with critter Bee.
+- Critter Bee is sold Beehive buildings for profession Farmer.
+- Ignore unit type MAX_ITEM_STACKS_DUMMY_HERO for item pickup checks.
+- Add JASS function QuestGetIconPath to library QuestUtils.
+- Store less data for info quests.
+- All three Paladin bosses have True Sight now.
+- Add cheat "-unlockcampaigns".
+- Give boss Azgalor in Outland class Warlock.
+- Quest reward item Tome of Sacrifices for Blood Elf quest 3 cannot be sold anymore.
+- SetUnitSkinWithHeroIcon keeps unit name and proper name now.
+- Add gate to the north of Echo Isles.
+- More shallow water at the coast of Northrend.
+- Store Fountain of Life per player.
+- "-suicide" and Selfdestruct are not possible on invulnerable units anymore.
+- Fix owners of several neutral units on the map.
+- Simplify registering NPCs.
+- Add Satyr Shipyard.
+- Fix icon position and category of research Improved Corrupted Ancient Protectors.
+- Fix trained units of Corrupted Entangled Gold Mine.
+- Add Satyr research Animate Dead.
+- Add Mechanical Dummy Pig to player selection.
+- Add custom models and icons for Satyr citizens.
+- Add alias "-date" for chat command "-time".
+- Add info quest entry for chat command "-date".
+- Farmhands can construct Wheat Fields now.
+- Do not duplicate Gold Mines on Dwarf Mine Shaft deaths.
+- CustomUnitTypes uses Indexer and reacts to building researches now.
+- Dummies and Dummy Sheeps in player selection have owner Neutral Passive now.
+- No more quest messages on healing or restoring heroes on Theramore.
+- Add leaderboard chat commands to corresponding quests.
+- Change base order ID for Random Class to avoid collision with crafting.
+- Keep Maiev invulnerable for Kael's Scroll.
+- Do not sell Crates, Cages, Egg Sacks and Explosive Barrels from Thieves Guilds anymore.
+- Scale down building Armory for all races.
+- ApplyHeroClassEx uses the unit's skin as unit type now for Customizable Heroes.
+- Fix tooltip for ability Divine Shield.
+- Lordearon Gryphon Riders are affected by Steel Ranged Weapons now.
+- Add icon ability Improved Archery for Lordaeron.
+- Stormwind Alliance Siege Tower is affected by Black Gunpowder now.
+- Lordaeron Alliance Siege Tower is affected by Steel Ranged Weapons now.
+- Change weapon type of Alliance Siege Towers to Artillery.
+- Add custom Long Rifles icon ability for Lordaeron.
+- Lordaeron Rifleman is affected by Steel Ranged Weapons now.
+- Fix Lordaeron Spearman portrait.
+- Fix Alliance Airship portrait.
+- Fix Stormwind Airship portrait.
+- Add research Fragmentation Shards for Lordaeron.
+- Fix affecting researches for Pandaren Cannon Tower.
+- Add research Fragmentation Shards for Stormwind.
+- Fix Magic Sentry for Stormwind Cannon Tower.
+- Add research Magic Sentry for race Lordaeron.
+- Fix affecting researches for all Militia units.
+- Change race of all Human and Pandaren citizens and children to Human for constructing buildings.
+- Add research Sundering Blades for race Lordaeron.
+- Fix icon position of unit Mage for race Lordaeron.
+- Fix tooltip of Pegasus Knight for race Lordaeron.
+- Remove Storm Hammers ability from Pegasus Knight for race Lordaeron.
+- Fix using GetBackpackItemIndex in Backpack UI.
+- Simplify library StringFormat.
+- Make neutral Icecrown Obelisks invulnerable.
+- Make Egg Sack owners in Felwood Neutral Hostile
+- Completely remove player hero and soul from the game if player leaves already during initial selection.
+- Remove Custom Lightning Effects.
+- Remove library KnockbackSimple.
+- Add JASS functions StringTrim, StringTrimLeft and StringTrimRight.
+- Add music chat commands and info quest.
+- Merge Event House into Research Tent and replace it with Armory for male citizens.
+- Fix mana costs of ability Summon Golem.
+- Fix scaling of unit Divine Golem.
+- Change hotkey of ability Slam of class Geomancer.
+- Change hotkey of ability Summon Wall of class Geomancer.
+- Add JASS function GetUnitsSelected to library SelectionUnitls.
+- Order fake command button abilities for all selected units of a player at once.
